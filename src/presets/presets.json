@@ -1,0 +1,95 @@
+{
+  "version": "1.0.0",
+  "presets": [
+    {
+      "id": "deep-focus",
+      "name": "Deep Focus",
+      "mood": "Concentrated, minimal",
+      "visualMode": "cymatics",
+      "colorPalette": "void",
+      "seed": 42,
+      "params": { "warmth": 0.3, "tension": 0.15, "density": 0.25, "movement": 0.2, "chaos": 0.05, "space": 0.4 }
+    },
+    {
+      "id": "ethereal-dream",
+      "name": "Ethereal Dream",
+      "mood": "Floating, iridescent",
+      "visualMode": "sacredGeometry",
+      "colorPalette": "cosmos",
+      "seed": 1618,
+      "params": { "warmth": 0.75, "tension": 0.1, "density": 0.5, "movement": 0.35, "chaos": 0.15, "space": 0.8 }
+    },
+    {
+      "id": "dark-ambient",
+      "name": "Dark Ambient",
+      "mood": "Deep, foreboding",
+      "visualMode": "cymatics",
+      "colorPalette": "void",
+      "seed": 666,
+      "params": { "warmth": 0.15, "tension": 0.7, "density": 0.35, "movement": 0.15, "chaos": 0.4, "space": 0.7 }
+    },
+    {
+      "id": "ocean-drift",
+      "name": "Ocean Drift",
+      "mood": "Rhythmic, flowing",
+      "visualMode": "phyllotaxis",
+      "colorPalette": "cosmos",
+      "seed": 7777,
+      "params": { "warmth": 0.6, "tension": 0.2, "density": 0.45, "movement": 0.6, "chaos": 0.1, "space": 0.65 }
+    },
+    {
+      "id": "forest-morning",
+      "name": "Forest Morning",
+      "mood": "Organic, peaceful",
+      "visualMode": "phyllotaxis",
+      "colorPalette": "earth",
+      "seed": 3141,
+      "params": { "warmth": 0.7, "tension": 0.1, "density": 0.55, "movement": 0.4, "chaos": 0.2, "space": 0.5 }
+    },
+    {
+      "id": "cosmic-voyage",
+      "name": "Cosmic Voyage",
+      "mood": "Expansive, grand",
+      "visualMode": "sacredGeometry",
+      "colorPalette": "cosmos",
+      "seed": 2001,
+      "params": { "warmth": 0.5, "tension": 0.3, "density": 0.65, "movement": 0.5, "chaos": 0.25, "space": 0.9 }
+    },
+    {
+      "id": "temple",
+      "name": "Temple",
+      "mood": "Sacred, resonant",
+      "visualMode": "sacredGeometry",
+      "colorPalette": "earth",
+      "seed": 108,
+      "params": { "warmth": 0.65, "tension": 0.2, "density": 0.4, "movement": 0.15, "chaos": 0.05, "space": 0.85 }
+    },
+    {
+      "id": "bloom",
+      "name": "Bloom",
+      "mood": "Bright, unfolding",
+      "visualMode": "phyllotaxis",
+      "colorPalette": "earth",
+      "seed": 5555,
+      "params": { "warmth": 0.8, "tension": 0.05, "density": 0.7, "movement": 0.55, "chaos": 0.1, "space": 0.55 }
+    },
+    {
+      "id": "resonance",
+      "name": "Resonance",
+      "mood": "Harmonic, building",
+      "visualMode": "cymatics",
+      "colorPalette": "cosmos",
+      "seed": 432,
+      "params": { "warmth": 0.55, "tension": 0.35, "density": 0.6, "movement": 0.45, "chaos": 0.15, "space": 0.6 }
+    },
+    {
+      "id": "entropy",
+      "name": "Entropy",
+      "mood": "Chaotic, dissolving",
+      "visualMode": "cymatics",
+      "colorPalette": "void",
+      "seed": 9999,
+      "params": { "warmth": 0.25, "tension": 0.8, "density": 0.75, "movement": 0.7, "chaos": 0.85, "space": 0.45 }
+    }
+  ]
+}
