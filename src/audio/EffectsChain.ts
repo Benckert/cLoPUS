@@ -10,6 +10,7 @@ export class EffectsChain {
   readonly compressor: Tone.Compressor;
   readonly input: Tone.Gain;
   readonly output: Tone.Gain;
+  private lastDecay = 4;
 
   constructor() {
     this.input = new Tone.Gain(1);
@@ -36,7 +37,10 @@ export class EffectsChain {
     this.filter.frequency.rampTo(settings.filterCutoff, 0.1);
     this.filter.Q.rampTo(settings.filterResonance, 0.1);
 
-    this.reverb.decay = settings.reverbDecay;
+    if (Math.abs(settings.reverbDecay - this.lastDecay) > 0.5) {
+      this.lastDecay = settings.reverbDecay;
+      this.reverb.decay = settings.reverbDecay;
+    }
     this.reverb.wet.rampTo(settings.reverbWet, 0.1);
 
     this.delay.delayTime.rampTo(Math.min(settings.delayTime, 1.5), 0.1);

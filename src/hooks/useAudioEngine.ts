@@ -22,7 +22,7 @@ export function useAudioEngine() {
     const engine = engineRef.current;
     if (!engine) return;
     if (isPlaying) {
-      engine.start();
+      engine.start().catch(console.error);
     } else {
       engine.stop();
     }
